@@ -33,15 +33,28 @@ A Quantower strategy that adds layered exits to underwater positions -- giving t
 
 ## Installation
 
-**Build from source:**
+**Option 1: Installer (recommended)**
+
+Download `NonStarterExitStrategy-Setup-x.x.x.exe` from [Releases](https://github.com/moravsky/non-starter-exit-strategy/releases).
+Run the installer -- it auto-detects your Quantower installation path.
+Restart Quantower.
+
+*Note: Windows Defender SmartScreen may flag the installer as an unrecognized app since it is unsigned. Click "More info" and then "Run anyway" to proceed.*
+
+**Option 2: Manual Install (ZIP)**
+
+1. Download `NonStarterExitStrategy-x.x.x.zip` from Releases.
+2. Right-click the downloaded `.zip` -> **Properties** -> check the **Unblock** box -> click **OK**.
+3. Extract the contents into `C:\Quantower\Settings\Scripts\Strategies\NonStarterExitStrategy`.
+4. Restart Quantower.
+
+**Option 3: Build from source**
 
 ```shell
-git clone <repo-url>
+git clone https://github.com/moravsky/non-starter-exit-strategy.git
 cd non-starter-exit-strategy
-.\deploy.ps1 -Target Prod
+.\deploy.ps1 -Config Release
 ```
-
-Restart Quantower after deploy.
 
 ---
 
